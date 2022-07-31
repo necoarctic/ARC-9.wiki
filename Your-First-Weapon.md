@@ -17,3 +17,6 @@ At minimum, you must define the following animations:
 * reload_insert (For shotgun reload weapons)
 * reload_finish (For shotgun reload weapons)
 * reload_ubgl (For weapons with an integral UBGL)
+
+At minimum, an Animation table entry must contain a Source, which can be a string or a `{"table", "of", "strings"}`. For other available parameters, see shared.lua.
+
