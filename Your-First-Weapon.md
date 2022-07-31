@@ -20,8 +20,7 @@ At minimum, you must define the following animations:
 
 Here is an example of a SWEP.Animations table:
 
-`
-SWEP.Animations = {
+`SWEP.Animations = {
     ["fire"] = {
         Source = {"shoot1", "shoot2", "shoot3"},
         -- Source = "mac10_idle",
@@ -49,5 +48,4 @@ SWEP.Animations = {
         Source = "idle"
     }
 
-}
-`
+}`
