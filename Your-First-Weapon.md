@@ -27,21 +27,27 @@ SWEP.Animations = {
         -- Source = "mac10_idle",
         Mult = 0.5
     },
+
     ["fire_iron"] = {
         Source = "idle"
     },
+
     ["reload"] = {
         Source = "reload1"
     },
+
     ["draw"] = {
         Source = "draw"
     },
+
     ["holster"] = {
         Source = "draw",
         Reverse = true
     },
+
     ["idle"] = {
         Source = "idle"
     }
+
 }
 `
