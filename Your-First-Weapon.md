@@ -17,39 +17,3 @@ At minimum, you must define the following animations:
 * reload_insert (For shotgun reload weapons)
 * reload_finish (For shotgun reload weapons)
 * reload_ubgl (For weapons with an integral UBGL)
-
-Here is an example of a SWEP.Animations table:
-
-`
-
-SWEP.Animations = {
-
-    ["fire"] = {
-        Source = {"shoot1", "shoot2", "shoot3"},
-        -- Source = "mac10_idle",
-        Mult = 0.5
-    },
-
-    ["fire_iron"] = {
-        Source = "idle"
-    },
-
-    ["reload"] = {
-        Source = "reload1"
-    },
-
-    ["draw"] = {
-        Source = "draw"
-    },
-
-    ["holster"] = {
-        Source = "draw",
-        Reverse = true
-    },
-
-    ["idle"] = {
-        Source = "idle"
-    }
-}
-
-`
