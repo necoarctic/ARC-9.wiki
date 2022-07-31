@@ -23,6 +23,7 @@ Here is an example of a SWEP.Animations table:
 `
 
 SWEP.Animations = {
+
     ["fire"] = {
         Source = {"shoot1", "shoot2", "shoot3"},
         -- Source = "mac10_idle",
