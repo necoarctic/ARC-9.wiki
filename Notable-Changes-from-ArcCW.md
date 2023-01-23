@@ -115,7 +115,7 @@ SWEP.RecoilAutoControl = 1 -- Multiplier for automatic recoil control.
 | n-Burst   | -n    | n    |
 
 ## Pellet Count (Num)
-In the weapon lua file, behavior is identical - DamageMin and DamageMax/Damage are _per pellet_ for both ArcCW and ARC9.
+In the weapon lua file, behavior is identical - DamageMin and DamageMax/Damage are _per-pellet_ for both ArcCW and ARC9.
 
 However, if your weapon modifies pellet count between one and multiple, the behavior is different. Consider the below two examples:
 
@@ -134,8 +134,10 @@ SWEP.DamageMin = 10
 SWEP.Num = 5
 -- Attachment sets Num to 1
 ```
-* In ArcCW, **total damage is unchanged** if you modify pellet count. Ex. 1 will do 5x4 = 20 damage, Ex. 2 will do 1x50 = 50 damage.
-* In ARC9, **per-pellet damage is unchanged** if you modify pellet count. Ex. 1 will do 5x20 = 100 damage, Ex. 2 will do 1x10 = 10 damage.
+* In ArcCW, **total damage is unchanged** if you modify Num. Ex. 1 will do 5x4 = 20 damage, Ex. 2 will do 1x50 = 50 damage.
+* In ARC9, **per-pellet damage is unchanged** if you modify Num. Ex. 1 will do 5x20 = 100 damage, Ex. 2 will do 1x10 = 10 damage.
+* Set `DistributeDamage` to make `DamageMax` and `DamageMin` act as **total** damage instead of per-pellet damage.
+* Set `NormalizeNumDamage` to make changes to `Num` not affect total damage (ArcCW behavior). Cannot be used at the same time as `DistributeDamage`.
 
 ## Trivia and Class
 Trivia is now a single table containing arbitrary keys and values, and Class is its own value. There is also now a Credits table.
