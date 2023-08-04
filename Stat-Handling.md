@@ -87,8 +87,10 @@ print(wep:GetProcessedValue("FunnyNumber"))
 ## Modifier
 Modifiers are how you make changes to an existing Base stat. There are 4 types of modifiers: **Override**, **Mult**, **Add**, and **Hook**, processed in that order.
 
+**Add** and **Mult** modifiers _only apply to numeric stats_, while **Override** and **Hook** modifiers work on all stats.
+
 ### Override
-The Override modifier sets the stat to the provided value. This is commonly used on non-numerical stats like tables, strings and boolean values.
+The Override modifier sets the stat to the provided value. This is commonly used on stats with non-numeric values since it is the only way to change them.
 
 Override modifiers can have a priority. This is set by adding a separate variable with `_Priority` appended to it. Priority defaults to 1. 
 
@@ -110,7 +112,7 @@ ATT.DamageMaxMult = 1.5
 ```
 
 ### Add
-The Mult modifier adds the provided value to the stat. Note that this happens *after* Mult modifiers.
+The Add modifier adds the provided value to the stat. Note that this happens *after* Mult modifiers.
 
 ```lua
 -- Adds 1 to clip size.
