@@ -2,7 +2,9 @@ Weapon attributes in ARC9 are incredibly dynamic and easy to manipulate.
 TODO more introduction text
 
 # Accessing Stats
-Use `SWEP:GetProcessedValue(base)` to access the current value of any stat. Example:
+Use `SWEP:GetProcessedValue(base, cached)` to access the current value of any stat.
+
+If `cached` is true, ARC9 will try to store the resulting value for a short time (<1s) and use it if possible. Use this if you are accessing the same stat frequently and do not need the most up to date value.
 
 ```lua
 local wep = Entity(1):Give("arc9_sexydeagle")
